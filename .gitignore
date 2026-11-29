@@ -1,0 +1,25 @@
+# .NET build output
+**/bin/
+**/obj/
+*.dll
+*.pdb
+*.exe
+*.zip
+stage-*/
+dist/
+
+# IDE and local settings
+.vs/
+.idea/
+.vscode/
+*.user
+*.suo
+.DS_Store
+Thumbs.db
+
+# Local game files, profiles and logs
+BepInEx/
+SPT_Runtime/
+EscapeFromTarkov_Data/
+profiles/
+*.log
